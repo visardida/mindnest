@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-50: #f6f7f4;
+  --color-sage-100: #e8ebe3;
+  --color-sage-200: #d1d7c7;
+  --color-sage-300: #b3bda3;
+  --color-sage-400: #95a17f;
+  --color-sage-500: #7a8768;
+  --color-sage-600: #5f6b51;
+  --color-sage-700: #4a5440;
+  --color-sage-800: #3d4535;
+  --color-sage-900: #343a2e;
+
+  --color-blush-50: #fdf6f3;
+  --color-blush-100: #fbeae3;
+  --color-blush-200: #f7d5c7;
+  --color-blush-300: #f0b6a0;
+  --color-blush-400: #e89070;
+  --color-blush-500: #dd6f4c;
+  --color-blush-600: #c95535;
+  --color-blush-700: #a8432b;
+  --color-blush-800: #8a3a28;
+  --color-blush-900: #723326;
+
+  --color-warm-50: #faf8f5;
+  --color-warm-100: #f3efe8;
+  --color-warm-200: #e8e0d3;
+  --color-warm-300: #d5c7b3;
+  --color-warm-400: #c0aa8e;
+  --color-warm-500: #b09474;
+  --color-warm-600: #a38264;
+  --color-warm-700: #886b53;
+  --color-warm-800: #6f5847;
+  --color-warm-900: #5b493c;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #343a2e;
+  background-color: #faf8f5;
+}
