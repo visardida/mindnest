@@ -3,7 +3,7 @@ import { LanguageProvider } from "@/context/LanguageContext";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "MindNest — Postpartum Mindfulness & Support",
+  title: "MindNest | Postpartum Mindfulness & Support",
   description:
     "Guided group sessions for new moms. Mindfulness, psychology, and community support during your postpartum journey.",
 };

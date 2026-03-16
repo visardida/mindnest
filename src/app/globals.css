@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Soft lavender — primary, calming */
+  /* Soft lavender, primary, calming */
   --color-sage-50: #f8f7fb;
   --color-sage-100: #eeedf5;
   --color-sage-200: #dddaec;
@@ -13,7 +13,7 @@
   --color-sage-800: #544a72;
   --color-sage-900: #3e3656;
 
-  /* Dusty rose — accent, warm */
+  /* Dusty rose, accent, warm */
   --color-blush-50: #fdf5f6;
   --color-blush-100: #fce8eb;
   --color-blush-200: #f9d0d8;
@@ -25,7 +25,7 @@
   --color-blush-800: #892a46;
   --color-blush-900: #742740;
 
-  /* Soft cream — background, neutral */
+  /* Soft cream, background, neutral */
   --color-warm-50: #faf9f7;
   --color-warm-100: #f4f1ed;
   --color-warm-200: #e9e4dd;

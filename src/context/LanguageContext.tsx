@@ -25,7 +25,7 @@ const translations: Record<Lang, Record<string, string>> = {
     "hero.title2": "navigate this",
     "hero.title3": "alone",
     "hero.description":
-      "Guided group sessions combining mindfulness practices and psychology for new moms — a safe space to breathe, connect, and heal.",
+      "Guided group sessions combining mindfulness practices and psychology for new moms. A safe space to breathe, connect, and heal.",
     "hero.cta1": "Find Your Group",
     "hero.cta2": "Learn More",
 
@@ -33,7 +33,7 @@ const translations: Record<Lang, Record<string, string>> = {
     "about.tag": "About Me",
     "about.title": "A gentle space for the {em}hardest{/em} and most beautiful season",
     "about.p1":
-      "The postpartum period is transformative — and often overwhelming. MindNest was created by licensed psychologists and certified mindfulness practitioners who understand what new mothers truly need.",
+      "The postpartum period is transformative, and often overwhelming. MindNest was created by licensed psychologists and certified mindfulness practitioners who understand what new mothers truly need.",
     "about.p2":
       "Our small-group sessions blend evidence-based psychology with mindfulness techniques, giving you practical tools to manage anxiety, build resilience, and reconnect with yourself.",
     "about.p3":
@@ -80,11 +80,11 @@ const translations: Record<Lang, Record<string, string>> = {
     "testimonials.t1.name": "Sarah M.",
     "testimonials.t1.detail": "Mom of 1, attended Breathe & Bond",
     "testimonials.t2.quote":
-      "The combination of real psychology and mindfulness was exactly what I needed. Not just 'take a deep breath' — actual tools that work at 3am.",
+      "The combination of real psychology and mindfulness was exactly what I needed. Not just 'take a deep breath', actual tools that work at 3am.",
     "testimonials.t2.name": "Priya K.",
     "testimonials.t2.detail": "Mom of twins, attended Inner Compass",
     "testimonials.t3.quote":
-      "I thought I was the only one struggling. Hearing other moms share their stories made me realize I wasn't broken — I was human.",
+      "I thought I was the only one struggling. Hearing other moms share their stories made me realize I wasn't broken. I was human.",
     "testimonials.t3.name": "Jessica L.",
     "testimonials.t3.detail": "Mom of 2, attended Rest & Restore",
 
@@ -99,7 +99,7 @@ const translations: Record<Lang, Record<string, string>> = {
       "Absolutely. Babies are welcome at every session. We expect noise, feeding breaks, and all the beautiful chaos that comes with a newborn.",
     "faq.q3": "How soon postpartum can I join?",
     "faq.a3":
-      "You can join as early as you feel ready — whether that's 2 weeks or 2 years postpartum. There's no expiration on needing support.",
+      "You can join as early as you feel ready, whether that's 2 weeks or 2 years postpartum. There's no expiration on needing support.",
     "faq.q4": "Are the sessions covered by insurance?",
     "faq.a4":
       "Many of our sessions qualify for insurance reimbursement through your mental health benefits. We provide superbills for out-of-network claims.",
@@ -110,7 +110,7 @@ const translations: Record<Lang, Record<string, string>> = {
     // CTA
     "cta.title": "Your healing starts with one small step",
     "cta.description":
-      "Join a group of moms who understand. Our next sessions begin soon — reserve your spot and give yourself the gift of support.",
+      "Join a group of moms who understand. Our next sessions begin soon. Reserve your spot and give yourself the gift of support.",
     "cta.placeholder": "Your email",
     "cta.button": "Get Started",
     "cta.disclaimer": "We'll send you upcoming session dates. No spam, ever.",
@@ -138,7 +138,7 @@ const translations: Record<Lang, Record<string, string>> = {
     "hero.title2": "përballosh këtë",
     "hero.title3": "vetëm",
     "hero.description":
-      "Seanca grupore të udhëhequra që kombinojnë praktika ndërgjegjësimi dhe psikologji për nënat e reja — një hapësirë e sigurt për të marrë frymë, për t'u lidhur dhe për t'u shëruar.",
+      "Seanca grupore të udhëhequra që kombinojnë praktika ndërgjegjësimi dhe psikologji për nënat e reja. Një hapësirë e sigurt për të marrë frymë, për t'u lidhur dhe për t'u shëruar.",
     "hero.cta1": "Gjej Grupin Tënd",
     "hero.cta2": "Mëso Më Shumë",
 
@@ -146,7 +146,7 @@ const translations: Record<Lang, Record<string, string>> = {
     "about.tag": "Rreth Meje",
     "about.title": "Një hapësirë e butë për sezonin më të {em}vështirë{/em} dhe më të bukur",
     "about.p1":
-      "Periudha pas lindjes është transformuese — dhe shpesh dërrmuese. MindNest u krijua nga psikologë të licencuar dhe praktikantë të certifikuar të ndërgjegjësimit që kuptojnë se çfarë kanë vërtet nevojë nënat e reja.",
+      "Periudha pas lindjes është transformuese, dhe shpesh dërrmuese. MindNest u krijua nga psikologë të licencuar dhe praktikantë të certifikuar të ndërgjegjësimit që kuptojnë se çfarë kanë vërtet nevojë nënat e reja.",
     "about.p2":
       "Seancat tona në grupe të vogla ndërthurrin psikologjinë e bazuar në evidencë me teknika ndërgjegjësimi, duke ju dhënë mjete praktike për të menaxhuar ankthin, ndërtuar qëndrueshmërinë dhe rilidhur me veten.",
     "about.p3":
@@ -193,11 +193,11 @@ const translations: Record<Lang, Record<string, string>> = {
     "testimonials.t1.name": "Sarah M.",
     "testimonials.t1.detail": "Nënë e 1, pjesëmarrëse në Merr Frymë & Lidhu",
     "testimonials.t2.quote":
-      "Kombinimi i psikologjisë së vërtetë dhe ndërgjegjësimit ishte pikërisht ajo që më duhej. Jo thjesht 'merr frymë thellë' — mjete të vërteta që funksionojnë në 3 të natës.",
+      "Kombinimi i psikologjisë së vërtetë dhe ndërgjegjësimit ishte pikërisht ajo që më duhej. Jo thjesht 'merr frymë thellë', mjete të vërteta që funksionojnë në 3 të natës.",
     "testimonials.t2.name": "Priya K.",
     "testimonials.t2.detail": "Nënë binjakësh, pjesëmarrëse në Busulla e Brendshme",
     "testimonials.t3.quote":
-      "Mendoja se isha e vetmja që po vuaja. Dëgjimi i historive të nënave të tjera më bëri të kuptoj se nuk isha e prishur — isha njerëzore.",
+      "Mendoja se isha e vetmja që po vuaja. Dëgjimi i historive të nënave të tjera më bëri të kuptoj se nuk isha e prishur. Isha njerëzore.",
     "testimonials.t3.name": "Jessica L.",
     "testimonials.t3.detail": "Nënë e 2, pjesëmarrëse në Pushim & Rigjenerim",
 
@@ -212,7 +212,7 @@ const translations: Record<Lang, Record<string, string>> = {
       "Absolutisht. Foshnjat janë të mirëpritura në çdo seancë. Presim zhurmë, pushime ushqimi dhe gjithë kaosin e bukur që vjen me një të porsalindur.",
     "faq.q3": "Sa shpejt pas lindjes mund të bashkohem?",
     "faq.a3":
-      "Mund të bashkoheni sapo të ndiheni gati — qoftë 2 javë apo 2 vite pas lindjes. Nuk ka skadim për nevojën e mbështetjes.",
+      "Mund të bashkoheni sapo të ndiheni gati, qoftë 2 javë apo 2 vite pas lindjes. Nuk ka skadim për nevojën e mbështetjes.",
     "faq.q4": "A mbulohen seancat nga sigurimi?",
     "faq.a4":
       "Shumë nga seancat tona kualifikohen për rimbursim sigurimesh përmes përfitimeve tuaja të shëndetit mendor. Ofrojmë superfatura për kërkesat jashtë rrjetit.",
@@ -223,7 +223,7 @@ const translations: Record<Lang, Record<string, string>> = {
     // CTA
     "cta.title": "Shërimi juaj fillon me një hap të vogël",
     "cta.description":
-      "Bashkohuni me një grup nënash që kuptojnë. Seancat e ardhshme fillojnë së shpejti — rezervoni vendin tuaj dhe jepini vetes dhuratën e mbështetjes.",
+      "Bashkohuni me një grup nënash që kuptojnë. Seancat e ardhshme fillojnë së shpejti. Rezervoni vendin tuaj dhe jepini vetes dhuratën e mbështetjes.",
     "cta.placeholder": "Email-i juaj",
     "cta.button": "Fillo Tani",
     "cta.disclaimer": "Do t'ju dërgojmë datat e seancave të ardhshme. Pa spam, kurrë.",
