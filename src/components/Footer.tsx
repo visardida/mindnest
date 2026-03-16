@@ -48,8 +48,8 @@ export default function Footer() {
             <a href="mailto:hello@mindnest-ks.com" className="text-sm text-sage-700 hover:text-sage-900 transition-colors">
               hello@mindnest-ks.com
             </a>
-            <a href="tel:+1234567890" className="text-sm text-sage-700 hover:text-sage-900 transition-colors">
-              +123-456-7890
+            <a href="tel:+38344313316" className="text-sm text-sage-700 hover:text-sage-900 transition-colors">
+              +383 44 313 316
             </a>
             <a href="https://www.mindnest-ks.com" className="text-sm text-sage-700 hover:text-sage-900 transition-colors">
               www.mindnest-ks.com
