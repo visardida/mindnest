@@ -1,43 +1,46 @@
-const sessions = [
-  {
-    title: "Breathe & Bond",
-    description:
-      "A gentle introduction to mindfulness for new moms. Learn breathing techniques to calm anxiety and strengthen your bond with baby.",
-    duration: "60 min",
-    group: "6–8 moms",
-    format: "Virtual",
-    highlight: false,
-  },
-  {
-    title: "Inner Compass",
-    description:
-      "Deeper psychological exploration. Process your birth experience, navigate identity shifts, and develop coping strategies with professional guidance.",
-    duration: "90 min",
-    group: "5–6 moms",
-    format: "In-Person & Virtual",
-    highlight: true,
-  },
-  {
-    title: "Rest & Restore",
-    description:
-      "Evening sessions focused on sleep, self-compassion, and letting go of perfectionism. Includes guided body scan meditation.",
-    duration: "45 min",
-    group: "8–10 moms",
-    format: "Virtual",
-    highlight: false,
-  },
-];
+"use client";
+
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function Sessions() {
+  const { t } = useLanguage();
+
+  const sessions = [
+    {
+      title: t("sessions.s1.title"),
+      description: t("sessions.s1.desc"),
+      duration: t("sessions.s1.duration"),
+      group: t("sessions.s1.group"),
+      format: t("sessions.s1.format"),
+      highlight: false,
+    },
+    {
+      title: t("sessions.s2.title"),
+      description: t("sessions.s2.desc"),
+      duration: t("sessions.s2.duration"),
+      group: t("sessions.s2.group"),
+      format: t("sessions.s2.format"),
+      highlight: true,
+    },
+    {
+      title: t("sessions.s3.title"),
+      description: t("sessions.s3.desc"),
+      duration: t("sessions.s3.duration"),
+      group: t("sessions.s3.group"),
+      format: t("sessions.s3.format"),
+      highlight: false,
+    },
+  ];
+
   return (
     <section id="sessions" className="py-24 md:py-32 px-6 bg-white">
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-16">
           <p className="text-sm tracking-widest uppercase text-blush-500 mb-4">
-            Our Sessions
+            {t("sessions.tag")}
           </p>
           <h2 className="font-serif text-3xl md:text-4xl font-medium text-sage-900">
-            Find the session that feels right
+            {t("sessions.title")}
           </h2>
         </div>
 
@@ -71,19 +74,19 @@ export default function Sessions() {
                 }`}
               >
                 <div className="flex justify-between">
-                  <span>Duration</span>
+                  <span>{t("sessions.duration")}</span>
                   <span className={session.highlight ? "text-white" : "text-sage-800"}>
                     {session.duration}
                   </span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Group size</span>
+                  <span>{t("sessions.group")}</span>
                   <span className={session.highlight ? "text-white" : "text-sage-800"}>
                     {session.group}
                   </span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Format</span>
+                  <span>{t("sessions.format")}</span>
                   <span className={session.highlight ? "text-white" : "text-sage-800"}>
                     {session.format}
                   </span>
@@ -97,7 +100,7 @@ export default function Sessions() {
                     : "bg-sage-700 text-white hover:bg-sage-800"
                 }`}
               >
-                Join This Group
+                {t("sessions.cta")}
               </a>
             </div>
           ))}

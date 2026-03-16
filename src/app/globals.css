@@ -1,38 +1,41 @@
 @import "tailwindcss";
 
 @theme {
-  --color-sage-50: #f6f7f4;
-  --color-sage-100: #e8ebe3;
-  --color-sage-200: #d1d7c7;
-  --color-sage-300: #b3bda3;
-  --color-sage-400: #95a17f;
-  --color-sage-500: #7a8768;
-  --color-sage-600: #5f6b51;
-  --color-sage-700: #4a5440;
-  --color-sage-800: #3d4535;
-  --color-sage-900: #343a2e;
+  /* Soft lavender — primary, calming */
+  --color-sage-50: #f8f7fb;
+  --color-sage-100: #eeedf5;
+  --color-sage-200: #dddaec;
+  --color-sage-300: #c4bfdb;
+  --color-sage-400: #a9a1c6;
+  --color-sage-500: #8e83b0;
+  --color-sage-600: #7a6d9e;
+  --color-sage-700: #655889;
+  --color-sage-800: #544a72;
+  --color-sage-900: #3e3656;
 
-  --color-blush-50: #fdf6f3;
-  --color-blush-100: #fbeae3;
-  --color-blush-200: #f7d5c7;
-  --color-blush-300: #f0b6a0;
-  --color-blush-400: #e89070;
-  --color-blush-500: #dd6f4c;
-  --color-blush-600: #c95535;
-  --color-blush-700: #a8432b;
-  --color-blush-800: #8a3a28;
-  --color-blush-900: #723326;
+  /* Dusty rose — accent, warm */
+  --color-blush-50: #fdf5f6;
+  --color-blush-100: #fce8eb;
+  --color-blush-200: #f9d0d8;
+  --color-blush-300: #f2a9b7;
+  --color-blush-400: #e87d93;
+  --color-blush-500: #d9577a;
+  --color-blush-600: #c43d63;
+  --color-blush-700: #a42f50;
+  --color-blush-800: #892a46;
+  --color-blush-900: #742740;
 
-  --color-warm-50: #faf8f5;
-  --color-warm-100: #f3efe8;
-  --color-warm-200: #e8e0d3;
-  --color-warm-300: #d5c7b3;
-  --color-warm-400: #c0aa8e;
-  --color-warm-500: #b09474;
-  --color-warm-600: #a38264;
-  --color-warm-700: #886b53;
-  --color-warm-800: #6f5847;
-  --color-warm-900: #5b493c;
+  /* Soft cream — background, neutral */
+  --color-warm-50: #faf9f7;
+  --color-warm-100: #f4f1ed;
+  --color-warm-200: #e9e4dd;
+  --color-warm-300: #d8cfc4;
+  --color-warm-400: #c3b5a6;
+  --color-warm-500: #ad9b8a;
+  --color-warm-600: #9a8575;
+  --color-warm-700: #806d5e;
+  --color-warm-800: #6a5a4f;
+  --color-warm-900: #584b42;
 
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Playfair Display", ui-serif, Georgia, serif;
@@ -43,6 +46,8 @@ html {
 }
 
 body {
-  color: #343a2e;
-  background-color: #faf8f5;
+  color: #3e3656;
+  background-color: #faf9f7;
+  font-size: 16px;
+  line-height: 1.7;
 }

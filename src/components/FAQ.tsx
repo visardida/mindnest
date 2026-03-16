@@ -1,42 +1,29 @@
 "use client";
 
 import { useState } from "react";
-
-const faqs = [
-  {
-    q: "Do I need any experience with mindfulness or therapy?",
-    a: "Not at all. Our sessions are designed for beginners and meet you exactly where you are. No prior experience needed.",
-  },
-  {
-    q: "Can I bring my baby?",
-    a: "Absolutely. Babies are welcome at every session. We expect noise, feeding breaks, and all the beautiful chaos that comes with a newborn.",
-  },
-  {
-    q: "How soon postpartum can I join?",
-    a: "You can join as early as you feel ready — whether that's 2 weeks or 2 years postpartum. There's no expiration on needing support.",
-  },
-  {
-    q: "Are the sessions covered by insurance?",
-    a: "Many of our sessions qualify for insurance reimbursement through your mental health benefits. We provide superbills for out-of-network claims.",
-  },
-  {
-    q: "What if I cry the entire time?",
-    a: "Then you cry the entire time, and that's completely okay. Many moms do, especially in their first session. Tears are welcome here.",
-  },
-];
+import { useLanguage } from "@/context/LanguageContext";
 
 export default function FAQ() {
   const [open, setOpen] = useState<number | null>(null);
+  const { t } = useLanguage();
+
+  const faqs = [
+    { q: t("faq.q1"), a: t("faq.a1") },
+    { q: t("faq.q2"), a: t("faq.a2") },
+    { q: t("faq.q3"), a: t("faq.a3") },
+    { q: t("faq.q4"), a: t("faq.a4") },
+    { q: t("faq.q5"), a: t("faq.a5") },
+  ];
 
   return (
     <section id="faq" className="py-24 md:py-32 px-6">
       <div className="mx-auto max-w-2xl">
         <div className="text-center mb-16">
           <p className="text-sm tracking-widest uppercase text-blush-500 mb-4">
-            FAQ
+            {t("faq.tag")}
           </p>
           <h2 className="font-serif text-3xl md:text-4xl font-medium text-sage-900">
-            Common questions
+            {t("faq.title")}
           </h2>
         </div>
 
